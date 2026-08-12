@@ -1,0 +1,366 @@
+% ============================================================
+% MARCO TEORICO
+% ------------------------------------------------------------
+% AGREGAR EN EL PREAMBULO (antes de \begin{document}):
+%
+%   \usepackage[utf8]{inputenc}
+%   \usepackage[spanish]{babel}
+%   \usepackage{graphicx}
+%   \usepackage{float}
+%   \usepackage{tabularx}
+%   \usepackage{booktabs}
+%   \usepackage[backend=biber,style=apa,natbib=true]{biblatex}
+%   \addbibresource{referencias.bib}
+%
+% Y AL FINAL DEL DOCUMENTO:
+%   \printbibliography[title={Referencias}]
+%
+% SIN SANGRIA DESPUES DE LOS SALTOS DE PARRAFO:
+%   la linea de abajo lo desactiva. Si la quieres para TODO el
+%   documento, muevela al preambulo o usa \usepackage{parskip}.
+% ============================================================
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+\section{Marco Teorico}
+\subsection{Antecedentes (Estado del arte)}
+
+Tesis, papers, ponencias y proyectos que resolvieron problemas similares al suyo, a nivel internacional, nacional y local
+
+\subsection{Antecedentes Internacionales}
+
+\begin{itemize}
+    \item \textit{“Mejorando la Comunicación en el E-Business con un chatbot híbrido basado en reglas y extracción ”}
+
+    autores : Onur Dogan y Omer Faruk Gurcan \cite{dogan2024}.
+
+    \item \textit{``Interactividad, Humanidad y Confianza: Un Enfoque Psicológico para la Adopción de Chatbots de IA en el E-Commerce''}
+
+    autores : Yi Ding y Muzammil Najaf \cite{ding2024}
+\end{itemize}
+
+\subsection{Antecedentes Nacionales}
+
+\begin{itemize}
+    \item \textit{``Desarrollo de un Chatbot Basado en Inteligencia Artificial para la Atención al Cliente en Centros de Revisión Técnico-Mecánica en Colombia''}
+
+    autores : Diego Fernando Yandun Pinchao e Iván Gabriel Revelo Benavides. Institución: Corporación Universitaria Remington - Trabajo de Grado, 2025 \cite{yandun2025}
+
+    \item \textit{``La Revolución de las Inteligencias Artificiales en la Atención y Servicio al Cliente en la Industria del Contact Center y BPO''}
+
+    autores : Daniela León R., Luis Felipe Meneses B., Camilo Andrés Villanueva L. \cite{leon2023}
+\end{itemize}
+
+\subsection{Antecedentes Locales}
+
+\begin{itemize}
+    \item \textit{“Análisis de la tendencia de la solución de una interacción con un Chatbot de atención al cliente, basado en análisis de sentimiento y otras variables”}
+
+    autores : Luz Stella Flórez Salazar \cite{florez2022}
+
+    Asesor: Edwin Nelson Montoya Múnera
+
+    Institución: Universidad EAFIT
+\end{itemize}
+
+% ==========================================================
+% PRIMER ESTUDIO INTERNACIONAL
+% ==========================================================
+\subsection{Primer Estudio Internacional : “Mejorando la Comunicación en el E-Business con un chatbot híbrido basado en reglas y extracción ”}
+
+Autores : Onur Dogan y Omer Faruk Gurcan (2024) \cite{dogan2024}
+
+\subsubsection{¿Qué problema específico intentaba resolver el trabajo?}
+
+Este proyecto desarrolla un chatbot híbrido fundamentado con reglas y extracción de información para resolver posibles problemas de comunicación \cite{dogan2024}.
+
+\subsubsection{¿En qué contexto ?}
+
+Este Proyecto/Estudio se desarrolla dentro de un ambiente E-Business. este Comercio electrónico(E-Business) está enfocado en una empresa que se dedica a la venta de electrónica y hardware, lo que sucede a nivel operacional es que el centro de atención al cliente se encuentra desbordado por la insuficiencia de personal en esta área que no puede suplir la alta demanda de consultas.\\ Los E-Business enfrenta grandes retos en atención al cliente, pues la mala comunicación produce insatisfacción, y ese impacto se multiplica : 100 clientes insatisfechos pueden repartir su insatisfacción con sus allegados y esta mala reputación puede llegar a 115 personas \cite{dogan2024}. Bueno los chatbots surgen como solución para responder consultas de forma rápida, reducir costos operativos y nos otorga a los humanos la oportunidad de encargarnos de tareas más complejas \cite{adam2021}. Este proyecto propuso un chatbot que combina dos enfoques y son los siguientes : reglas predefinidas(para preguntas frecuentes y simples) y extraccion de informacion (para preguntas complejas).\\Se identifican tres temas principales:
+\\ \\IA para mejorar la comunicación: se han usado análisis predictivos, asistentes virtuales(siri, alexa) y chatbots para optimizar la comunicación con clientes en E-Business.\\ \\ Chatbots en E-Business: los estudios muestran que los chatbots mejoran la satisfacción del cliente, porque agilizan transacciones y reducen costos \cite{adam2021}. Varios estudios analizan su aceptación tecnológica.\\ \\ Contribuciones del estudio : La mayoría de proyectos o investigaciones previas usa solo uno de los dos enfoques. Este proyecto es el disruptor del pasado y llena un vacío combinando ambos enfoques en un solo sistema y evalúa tanto el rendimiento técnico como la satisfacción del cliente \cite{dogan2024}
+
+\subsubsection{¿Qué arquitectura, tecnologías o metodología emplearon?}
+
+\begin{center}
+    \includegraphics[width=0.8\textwidth]{img/imgArquitectura.png}
+\end{center}
+
+\textbf{Figura 1.} Arquitectura utilizada. Tomado de \cite{dogan2024}.
+
+\vspace{0.5cm}
+
+\begin{center}
+    \includegraphics[width=0.8\textwidth]{img/imgModulos.png}
+\end{center}
+
+\textbf{Figura 2.} Módulos del sistema. Tomado de \cite{dogan2024}.
+
+Se usaron dos métodos de evaluación : Método basado en reglas, Métodos generativo.
+
+\subsubsection{¿Cómo lo resolvieron ?}
+
+El componente basado en reglas usa árboles de decisión y expresiones regulares para manejar preguntas frecuentes.
+
+\begin{center}
+    \includegraphics[width=0.8\textwidth]{img/imgExtractiveQA.png}
+\end{center}
+
+\textbf{Figura 3.} Componente extractivo. Tomado de \cite{dogan2024}.
+
+\vspace{0.5cm}
+
+\begin{center}
+    \includegraphics[width=0.8\textwidth]{img/RulesBasedMethod.png}
+\end{center}
+
+\textbf{Figura 4.} Método basado en reglas. Tomado de \cite{dogan2024}.
+
+El componente extractivo usa NLP avanzado (tokenización, BERT, SVM, TextRank) esto para responder preguntas complejas buscando en documentos \cite{devlin2019}.
+
+\subsubsection{¿Qué lograron?}
+
+A través del desarrollo del chatbot hibrido que combina dos enfoques diferentes, los autores lograron transformar la eficiencia operativa y la percepción del cliente \cite{dogan2024}.
+
+\subsubsection{¿Qué métricas o evidencias respaldan sus conclusiones?}
+
+El chatbot permite gestionar el alto flujo de consultas de manera casi instantánea, mejorando indudablemente en la optimización del uso del tiempo del personal humano.\\ El tiempo promedio de espera bajo de 20 minutos a solo 41 segundos entonces hubo una reduccion drastica del tiempo de respuesta \cite{dogan2024}.\\
+Las preguntas simples se resolvieron en 4 segundos mientras que las complejas que requieren búsqueda en documentos extensos tomaron aproximadamente 14 segundos.\\
+El sistema logro su comtido permitiendo que el personal humano pueda dedicarse a tareas mas complejas, entonces este sistema funciona como un complemento mas no un remplazo.\\
+El estudio demostro que al combinar estos dos enfoques mencionados anteriormente ofrece una versatilidad superior a los sistemas anteriores que tenian un enfoque individual.\\
+Precision del metodo basado en reglas : Alcanzo un 98\% de precision tras analizar 1.684 consultas (1.102 positivas 32 negativas) \cite{dogan2024}.
+
+\begin{center}
+    \includegraphics[width=0.8\textwidth]{img/predicted.png}
+\end{center}
+
+Eficacia del método extractivo : El 91\% de los usuarios calificó este enfoque como bueno o excelente \cite{dogan2024}.
+
+este proyecto/estudio dice que este sistema puede aplicarse a otras organizaciones gracias a su arquitectura de cuatro modulos (Preprocesamiento, procesamiento de entrada, modelado y salida) entonces podemos decir que el estudio nos indica que este sistema es totalmente escalable a otras organizaciones por su buena arquitectura basada en modulos.\\ \\
+Este sistema logro revertir la tendencia de comentarios negativos mediante una atención mas ágil y precisa, obtuvieron un promedio de 4.29/5 en la escala likert lo cual nos indica la puntuacion de satisfaccion general, esta calificacion nos dice que el 54\% de los usuarios otorgaron una puntuacion maxima y la calidad percibida en el metodo extractivo/generativo, nos indica que el 52\% califico al sistema como “Excelente” y el 32\% como “ Bueno” \cite{dogan2024}
+
+\begin{center}
+    \includegraphics[width=0.8\textwidth]{img/satisfactionScore.png}
+\end{center}
+
+\subsubsection{GAP}
+
+Aunque el sistema es avanzado pues por su enfoque híbrido, los autores no cubrieron aspectos fundamentales de la interacción humana, no menciona nada por ejemplo de un Soporte Multilingüe, El estudio se centró únicamente en un idioma “ingles” entonces no probaron como el sistema interactuaba en un entorno global con varios lenguajes, Tampoco integran un módulo para un sistema de perfiles entonces el chatbot responde de forma estándar; no sabe quien és el cliente, su historial de compras o preferencias personales lo cual limita la recomendación de productos.
+
+Otra cosa que se queda por fuera es que el componente extractivo solo puede responder con lo que ya está escrito en un documento, entonces si la respuesta no existe literalmente en el texto el bot simplemente no puede ayudar, no razona ni construye una respuesta nueva. Esto lo deja corto para un negocio como el interiorismo, donde el cliente muchas veces no sabe ni cómo pedir lo que quiere y necesita que le sugieran opciones.
+
+% ==========================================================
+% SEGUNDO ESTUDIO INTERNACIONAL
+% ==========================================================
+\subsection{Segundo Estudio Internacional : “Interactividad, Humanidad y Confianza: Un Enfoque Psicológico para la Adopción de Chatbots de IA en el E-Commerce”}
+
+Autores : Yi Ding y Muzammil Najaf (2024) — BMC Psychology \cite{ding2024}
+
+\subsubsection{¿Qué problema específico intentaba resolver el trabajo?}
+
+este trabajo aborda el problema de la resistencia o barrera psicológica del cliente hacia el uso de chatbots, a diferencia del estudio anterior que se centraba en la velocidad técnica \cite{ding2024}.
+
+Hay diversos problemas que afectan al consumidor utilizar los chatbots por ejemplo tenemos la falta de confianza, pues los usuarios regularmente subestiman la capacidad del chatbot para manejar los datos; la frialdad en la interacción pues gracias a los chatbots tradicionales se perciben como máquinas rígidas, lo que limita su adopción; también tenemos un factor denominado “disfrute” ignorado, intenta resolver la duda si una interacción que fue placentera o divertida realmente influye en la decisión de usar un chatbot, o si los usuarios únicamente buscan utilidad pura \cite{ding2024}
+
+\subsubsection{¿En qué contexto?}
+
+Este estudio está dentro del contexto del E-commerce moderno bajo un enfoque psicológico y cultural; pues mencionamos cultural porque el estudio se realizó en el sur de china, un mercado totalmente digitalizado donde plataformas como Taobao dominan el comercio electrónico, la población escogida para llevar a cabo este estudio fueron profesionales con conocimientos previos en el uso de IA, esto significa que este estudio no es dirigido a novatos usuarios comunes, sino sobre personas que ya conocen las herramientas pero cuya intención de adoptarla depende de factores como calidad de la experiencia \cite{ding2024}. En contexto académico es la Teoria de Confirmación de Expectativas (EXT) \cite{bhattacherjee2001}. Este estudio busca entender que pasa en la mente del consumidor cuando el chatbot supera lo que el usuario esperaba de el, en términos de sentirse humano y ser interactivo
+
+\subsubsection{Metodología de Investigación}
+
+Los autores emplearon un enfoque empírico-analítico basado en : Muestreo recolectaron datos de 343 consumidores. Para este análisis utilizaron Una encuesta online con Escalas Likert(del 1 al 5 o al 7) validadas previamente en la literatura científica, esto les permitió transformar percepciones en estadística \cite{ding2024}
+
+\subsubsection{Modelo Arquitectónico}
+
+En este estudio no construyeron un bot, sino un Modelo de adopción tecnológica fundamentado en la teoría de confirmación de expectativas \cite{bhattacherjee2001}. La estructura de su solución funciona como un flujo lógico entonces contiene inputs, procesador central, output, acelerador. Inputs(variables independientes):interactividad y Humanidad Percibida. Procesador central (Mediador): La confianza es el núcleo del modelo sin confianza los inputs no generan el resultado deseado. Output (Variable dependiente): intención de adopción. Acelerador (Moderador) : El disfrute percibido, pues este elemento interactúa como un catalizador que aumenta la potencia de la confianza sobre la intención de uso \cite{ding2024}
+
+\subsubsection{¿Qué lograron?}
+
+lograron validar un modelo psicológico de comportamiento, su principal logro fue demostrar que como se construye la lealtad del cliente a través de factores emocionales y perceptivos \cite{ding2024}
+
+\begin{center}
+    \includegraphics[width=0.8\textwidth]{img/ResumenResultado.png}
+\end{center}
+
+\subsubsection{GAP}
+
+El estudio nos dice muy bien el ``qué'' pero no el ``cómo''. Los autores demuestran que la humanidad percibida y la interactividad construyen confianza, pero en ningún momento aterrizan eso en una tecnología concreta, no construyeron ni probaron un chatbot real, entonces uno se queda sin saber qué arquitectura o qué modelo de lenguaje se necesita para que el bot efectivamente se sienta humano.
+
+Otra limitación es la muestra, pues trabajaron con 343 consumidores del sur de China que además ya eran profesionales con conocimiento previo en IA \cite{ding2024}. Eso deja por fuera al usuario común y también deja por fuera el contexto latinoamericano, donde la confianza digital y los hábitos de compra funcionan distinto. Tampoco midieron comportamiento real de compra, solo midieron la intención de adopción, que no siempre termina convirtiéndose en una venta.
+
+% ==========================================================
+% PRIMER ESTUDIO NACIONAL
+% ==========================================================
+\subsection{Primer Estudio Nacional : ``Desarrollo de un Chatbot Basado en Inteligencia Artificial para la Atención al Cliente en Centros de Revisión Técnico-Mecánica en Colombia''}
+
+autores: Diego Fernando Yandun Pinchao e Iván Gabriel Revelo Benavides \cite{yandun2025}
+
+\subsubsection{¿Qué problema específico intentaba resolver el trabajo?}
+
+El estudio identifica una dificultad de la comunicación entre la complejidad normativa del estado y el ciudadano común. Entrando en materia los problemas que enfrentan son los siguientes : Los usuarios desconocen requisitos legales, costos vigentes y horarios, lo que induce a trámites fallidos y pérdida de tiempo, a su vez el usuario tiene dificultad con términos técnicos y legales, sin descuido alguno los procesos que manejan los centros de RTM en colombia suelen tener procesos manuales lo que retrasa el flujo de vehículos \cite{yandun2025}.
+
+El problema central era la brecha informativa causada por el uso de lenguaje técnico especializado y la falta de canales de atención inmediata, lo que resultaba en trámites fallidos, pérdida de tiempo para los usuarios y una alta carga operativa para el personal de los centros.
+
+\subsubsection{¿En qué contexto?}
+
+El estudio se ubica en un entorno local y altamente regulado:\\
+Centros de Revisión Técnico-Mecánica (RTM) en Colombia.\\ El chatbot debe alinearse con las disposiciones del Ministerio de Transporte, el RUNT y la Superintendencia de Puertos y Transportes.\\ Un público diverso que incluye desde mecánicos hasta propietarios de vehículos en zonas rurales, con diferentes niveles de alfabetización digital \cite{yandun2025}.\\ \\
+Este entorno atiende a una población diversa que incluye conductores de zonas urbanas y rurales con niveles variados de alfabetización digital, lo que exigía una solución que garantizara la privacidad de los datos y la inclusión social \cite{ley1581}.
+
+\subsubsection{Metodología de Investigación}
+
+Los autores estructuraron su trabajo mediante un enfoque de desarrollo orientado al usuario y pruebas con casos reales.\\ La metodología consistió en recolectar patrones de consulta frecuente de fuentes oficiales y usuarios para alimentar el sistema. Utilizaron una estrategia de normalización lingüística mediante un sistema de sinónimos, lo que permitió que el bot entendiera términos coloquiales como ``papeles'' o ``vueltas'' y los asociara a la intención correcta de ``requisitos''.\\ Finalmente, validaron el sistema a través de pruebas funcionales específicas donde compararon las respuestas del chatbot con la realidad operativa de los centros de revisión \cite{yandun2025}.
+
+\subsubsection{Modelo Arquitectónico}
+
+En este proyecto no se utilizó la nube, sino que construyeron una arquitectura local para garantizar el control total de la información.\\ El motor principal es el modelo de lenguaje Llama 3 operando a través de Ollama en un servidor interno.\\ La estructura lógica se basa en un backend programado en Python con el framework Flask que conecta la IA con una interfaz visual sencilla en HTML.\\ El modelo funciona bajo un ``System Prompt'' que restringe las respuestas de la IA únicamente al dominio de la mecánica automotriz, actuando como un filtro que evita que el bot se desvíe del tema principal del negocio \cite{yandun2025}.
+
+\subsubsection{¿Qué lograron?}
+
+Lograron demostrar que una IA de código abierto puede automatizar la atención al cliente de forma inmediata sin depender de asesores humanos.\\ Validaron que el sistema puede entregar con precisión precios, horarios y requisitos legales, eliminando los tiempos de espera que antes eran de varios minutos. Su mayor logro fue la creación de una herramienta que promueve el acceso equitativo a la información, demostrando que la inteligencia artificial es efectiva cuando logra traducir conceptos técnicos complejos a un lenguaje ciudadano sencillo y funcional \cite{yandun2025}.
+
+\subsubsection{GAP}
+
+El principal vacío es que el estudio no reporta métricas cuantitativas duras, se quedaron en pruebas funcionales donde comparaban respuestas contra la realidad operativa, pero no hay un porcentaje de precisión, ni un tiempo de respuesta medido, ni una encuesta de satisfacción como sí la tenía el estudio de Dogan y Gurcan. Entonces uno no puede comparar objetivamente qué tan bueno es el sistema.
+
+Además el ``System Prompt'' restrictivo es un arma de doble filo, porque evita que el bot se desvíe pero también lo vuelve rígido, no tiene memoria del historial del usuario ni capacidad de recomendar nada, solo informa. Tampoco evaluaron la concurrencia, es decir qué pasa si 200 personas escriben al mismo tiempo a ese servidor local, ni el costo real del hardware, que para una pyme es justamente la decisión más importante. Y todo quedó en una interfaz web propia, sin integrarse a WhatsApp o redes sociales que es donde realmente está el cliente.
+
+% ==========================================================
+% SEGUNDO ESTUDIO NACIONAL
+% ==========================================================
+\subsection{Segundo Estudio Nacional : ``La Revolución de las Inteligencias Artificiales en la Atención y Servicio al Cliente en la Industria del Contact Center y BPO''}
+
+autores : Daniela León R., Luis Felipe Meneses B., Camilo Andrés Villanueva L. \cite{leon2023}
+
+\subsubsection{¿Qué problema específico intentaba resolver el trabajo?}
+
+Este trabajo busca resolver la crisis de calidad e inconsistencia en el servicio que enfrentan los Contact Centers y las empresas de BPO.\\ El problema principal es que estas industrias sufren por una altísima rotación de personal, agentes con poca capacitación y falta de interés en la atención, lo que termina en experiencias negativas para el usuario. Además, intenta abordar el reto de cómo integrar la IA para eliminar tareas repetitivas sin que esto genere un impacto ético negativo o desempleo masivo, buscando un equilibrio entre la automatización y el valor del trabajo humano \cite{leon2023}.
+
+\subsubsection{¿En qué contexto?}
+
+El estudio se sitúa en la industria de servicios de tercerización (BPO) en Colombia, un sector que crece aceleradamente pero que lucha con tiempos de espera prolongados y riesgos de fraude.\\ El contexto es el de una transformación digital donde el 60\% de los clientes ya prefiere usar chatbots \cite{leon2023}, pero dentro de un marco legal estricto como la Ley 1581 de 2012 para la protección de datos personales \cite{ley1581}. Académicamente, se apoya en una comparación internacional entre potencias como Estados Unidos, China y Brasil para entender cómo Colombia puede adoptar estas tecnologías de forma ética y eficiente.
+
+\subsubsection{Metodología de Investigación}
+
+Los autores utilizaron un enfoque cualitativo basado en una investigación documental y de campo.\\ Realizaron 6 entrevistas a profundidad con perfiles clave del sector, incluyendo gerentes, ingenieros de sistemas y agentes de servicio.\\ La metodología consistió en identificar los problemas críticos de la industria, codificar las respuestas de los expertos mediante palabras clave y organizar todo el análisis a través de mapas conceptuales.\\ Esto les permitió obtener una visión real y práctica desde adentro de las empresas, y no solo quedarse en la teoría de los libros \cite{leon2023}.
+
+\subsubsection{Modelo Arquitectónico}
+
+En este estudio no se diseña una aplicación única, sino que se propone un modelo de implementación basado en tres fases fundamentales: adquisición de datos, entrenamiento de modelos y aplicación final. La estructura sugerida integra herramientas comerciales potentes como Watson Assistant de IBM y Alexa para el procesamiento de lenguaje natural y el análisis de sentimientos.\\ El flujo lógico del modelo plantea que la IA debe funcionar como un asistente para el agente humano, filtrando las dudas comunes y dejando los casos complejos a las personas, asegurando siempre que existan métricas de evaluación claras \cite{leon2023}.
+
+\subsubsection{¿Qué lograron?}
+
+Lograron identificar que la IA puede revolucionar el Contact Center siempre y cuando se vea como un complemento y no como un reemplazo total.\\ Validaron, a través del consenso de los expertos entrevistados, que una implementación exitosa reduce costos y mejora la eficiencia operativa de forma inmediata.\\ Su mayor logro fue establecer una hoja de ruta donde la colaboración entre humanos e IA, junto con una capacitación constante de los agentes en nuevas tecnologías, es la única forma de garantizar que la automatización no destruya la personalización que el cliente tanto valora \cite{leon2023}.
+
+\subsubsection{GAP}
+
+El vacío más evidente es que todo se queda en el papel, no hay prototipo, no hay implementación y por lo tanto no hay ninguna métrica que respalde las conclusiones más allá de la opinión de los entrevistados. Y ahí aparece otro problema, porque son apenas 6 entrevistas, una muestra bastante pequeña para sacar conclusiones sobre toda una industria.
+
+También hay un sesgo hacia soluciones empresariales grandes, pues proponen Watson Assistant de IBM y Alexa, que son herramientas costosas y pensadas para operaciones de gran volumen. Una pyme del sector creativo no podría costear ni administrar ese tipo de infraestructura, entonces la hoja de ruta que proponen no es directamente aplicable a empresas pequeñas. Adicionalmente el estudio no contempla modelos de lenguaje de gran escala de código abierto, que hoy son justamente la alternativa viable para ese tipo de negocio.
+
+% ==========================================================
+% PRIMER ESTUDIO LOCAL
+% ==========================================================
+\subsection{Primer Estudio Local : “Análisis de la tendencia de la solución de una interacción con un Chatbot de atención al cliente, basado en análisis de sentimiento y otras variables”}
+
+autores : Luz Stella Flórez Salazar. Asesor: Edwin Nelson Montoya Múnera. Institución: Universidad EAFIT \cite{florez2022}
+
+\subsubsection{¿Qué problema específico intentaba resolver el trabajo?}
+
+Este estudio busca resolver el problema del ``desborde'' ineficiente, es decir, determinar el momento exacto en que un chatbot debe dejar de atender a un usuario y transferir la conversación a un asesor humano.\\ El problema central es que muchas veces los chatbots no resuelven la duda del cliente y el sistema no se da cuenta, lo que genera frustración.\\ La autora intenta evitar que el usuario tenga que pedir ayuda humana explícitamente, buscando que el sistema detecte automáticamente señales de insatisfacción o estancamiento en la charla para intervenir antes de que la experiencia sea totalmente negativa \cite{florez2022}.
+
+\subsubsection{¿En qué contexto?}
+
+El trabajo se sitúa en el sector de servicios públicos, específicamente analizando las interacciones del chatbot ``Ema''.\\ El contexto técnico es el de la Ciencia de Datos y la Analítica, utilizando un volumen masivo de información (más de 420.000 conversaciones) almacenadas en bases de datos modernas como Cosmos DB.\\ Un factor crítico del contexto es la limitación operativa: la empresa solo cuenta con 20 asesores humanos, por lo que el modelo no solo debe ser preciso, sino también equilibrado para no saturar al personal con transferencias innecesarias \cite{florez2022}.\\ Académicamente, se fundamenta en la metodología CRISP-DM para asegurar un proceso de minería de datos riguroso \cite{wirth2000}.
+
+\subsubsection{Metodología de Investigación}
+
+La autora empleó un enfoque cuantitativo y experimental siguiendo las etapas de CRISP-DM \cite{wirth2000}.\\ Primero, realizó un análisis exploratorio donde descubrió que las calificaciones de los usuarios no servían como métrica porque casi nadie califica (solo el 5\%).\\ Luego, comparó diferentes herramientas de procesamiento de lenguaje natural como AFINN y TextBlob, decidiéndose por VADER \cite{hutto2014} para el análisis de sentimientos por su mejor desempeño con el español informal.\\ La metodología incluyó la creación de tres algoritmos de etiquetado por reglas y el entrenamiento de modelos de aprendizaje automático (Machine Learning) con datos balanceados para garantizar que el sistema aprendiera a identificar correctamente tanto los casos de éxito como los de fracaso \cite{florez2022}.
+
+\subsubsection{Modelo Arquitectónico}
+
+El modelo propuesto no se basa en una sola variable, sino en una arquitectura de decisión combinada que analiza tres factores clave: el sentimiento acumulado del usuario (si se va enojando más con cada mensaje), la repitencia de frases medida por similitud de coseno (si el usuario repite lo mismo porque no le entienden) y la cantidad de interacciones totales.\\ El motor principal del modelo final es un Árbol de Decisión con submuestreo, que actúa como un clasificador inteligente.\\ Esta estructura permite que el sistema tome la decisión de transferir al humano basándose en la tendencia de la conversación y no solo en una palabra aislada, integrando técnicas de TF-IDF para evaluar qué tan estancado está el diálogo \cite{florez2022}.
+
+\subsubsection{¿Qué lograron?}
+
+Lograron construir un modelo de predicción altamente confiable con un F1-score de 0.92, lo que significa que el sistema es muy preciso al identificar cuándo un cliente está frustrado y necesita un humano.\\ Demostraron que la combinación de análisis de sentimiento y repitencia de frases es mucho más efectiva que esperar a que el usuario se queje o califique el servicio.\\ El mayor logro fue entregar una solución práctica que puede ajustarse según la disponibilidad real de asesores en la empresa, permitiendo que la tecnología actúe como un filtro inteligente que mejora la satisfacción del cliente sin colapsar el centro de atención \cite{florez2022}.
+
+\subsubsection{GAP}
+
+El estudio resuelve muy bien cuándo sacar al bot de la conversación, pero no hace nada por mejorar la calidad de la respuesta del bot en sí, o sea acepta que el chatbot va a fallar y solo se encarga de detectar la falla a tiempo. Nuestro proyecto apunta justamente al otro lado del problema, que es que el bot falle menos.
+
+Otro vacío importante es la dependencia de datos históricos, porque el modelo necesitó más de 420.000 conversaciones etiquetadas para entrenarse \cite{florez2022}, y una empresa pequeña simplemente no tiene ese volumen de información. Además VADER fue diseñado originalmente para textos en inglés de redes sociales \cite{hutto2014}, entonces su desempeño con el español coloquial colombiano, con modismos y errores de escritura, queda como un punto débil que la misma autora no logra cerrar del todo. Por último el trabajo se apoya en Machine Learning clásico (árboles de decisión, TF-IDF) y no explora modelos de lenguaje de gran escala, que hoy permiten entender el contexto de la conversación sin necesidad de tanto dato etiquetado.
+
+% ==========================================================
+% SINTESIS
+% ==========================================================
+\subsection{Síntesis del Estado del Arte}
+
+Si miramos los cinco trabajos juntos aparece un patrón bastante claro. Por un lado están los estudios técnicos, que se enfocan en que el bot responda rápido y sin equivocarse \cite{dogan2024,yandun2025}, y por el otro están los estudios humanos, que se enfocan en la confianza, la percepción y el momento correcto de pasarle la conversación a una persona \cite{ding2024,leon2023,florez2022}. Ninguno de los dos grupos resuelve el problema completo por sí solo, porque un bot muy rápido pero frío igual espanta al cliente, y un bot muy amable pero que se equivoca tampoco sirve.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}p{2.6cm}p{2.4cm}XX@{}}
+\toprule
+\textbf{Estudio} & \textbf{Enfoque} & \textbf{Aporte principal} & \textbf{Limitación (GAP)} \\
+\midrule
+Dogan y Gurcan \cite{dogan2024} & Técnico híbrido (reglas + extracción) & 98\% de precisión y espera reducida de 20 min a 41 s & Un solo idioma, sin perfiles de usuario ni recomendación \\
+\addlinespace
+Ding y Najaf \cite{ding2024} & Psicológico (ECT) & La confianza media entre interactividad, humanidad y adopción & No construyen bot; muestra limitada a un país y perfil experto \\
+\addlinespace
+Yandun y Revelo \cite{yandun2025} & Técnico local (Llama 3 + Ollama) & Viabilidad de un LLM de código abierto en servidor propio & Sin métricas duras, sin memoria ni multicanal \\
+\addlinespace
+León et al. \cite{leon2023} & Cualitativo sectorial & Hoja de ruta ética para IA en BPO colombiano & Sin prototipo; solo 6 entrevistas; soluciones costosas \\
+\addlinespace
+Flórez Salazar \cite{florez2022} & Analítica de datos & F1-score de 0.92 prediciendo cuándo transferir a un humano & Requiere 420.000 conversaciones; no mejora la respuesta del bot \\
+\bottomrule
+\end{tabularx}
+\caption{Comparación de los antecedentes revisados.}
+\label{tab:sintesis}
+\end{table}
+
+De la Tabla \ref{tab:sintesis} se desprenden tres vacíos que este proyecto retoma. El primero es que ningún estudio junta el rendimiento técnico con la dimensión de confianza, o sea que se mide una cosa o la otra pero nunca las dos al tiempo. El segundo es que las soluciones colombianas revisadas o son cerradas y rígidas \cite{yandun2025} o directamente no se implementan \cite{leon2023}, entonces no hay evidencia local de un chatbot con LLM que además recomiende y mantenga contexto. Y el tercero es que ninguno de los cinco trabaja sobre un sector creativo como el interiorismo, donde el cliente no llega con una pregunta cerrada tipo ``cuánto cuesta la revisión'' sino con una idea difusa que hay que ayudarle a aterrizar.
+
+Ahí es donde se ubica nuestra propuesta, en un chatbot basado en modelos de lenguaje de gran escala que no solo responda sino que guíe, mantenga el hilo de la conversación y sea evaluado tanto por su precisión como por la percepción del cliente.
+
+% ==========================================================
+% BASES TEORICAS
+% ==========================================================
+\subsection{Bases Teóricas}
+
+El dominio general de su problema. Define el área amplia de conocimiento en que se inscribe su proyecto.
+
+\subsubsection{Conceptos fundamentales}
+
+\textbf{Inteligencia Artificial conversacional y chatbots.} Un chatbot es un sistema de software que sostiene una conversación con una persona usando lenguaje natural. Históricamente se dividen en dos familias: los basados en reglas, que siguen árboles de decisión y patrones fijos, y los generativos, que producen la respuesta a partir de un modelo estadístico del lenguaje. Los primeros son predecibles pero rígidos, los segundos son flexibles pero pueden equivocarse, y por eso trabajos como el de Dogan y Gurcan optan por combinarlos \cite{dogan2024}. La evidencia muestra además que la forma en que el bot se comunica influye directamente en que el usuario acepte o no sus indicaciones \cite{adam2021}.
+
+\textbf{Procesamiento de Lenguaje Natural (PLN).} Es el área que le permite a una máquina interpretar texto escrito por humanos. Incluye tareas como la tokenización (partir el texto en unidades), la detección de intención (entender qué quiere el usuario) y la extracción de entidades (identificar datos concretos como fechas, medidas o materiales).
+
+\textbf{Arquitectura Transformer y modelos de lenguaje de gran escala (LLM).} El Transformer introdujo el mecanismo de atención, que le permite al modelo ponderar la importancia de cada palabra frente a todas las demás de la frase \cite{vaswani2017}. Sobre esa base se construyeron modelos como BERT, orientado a comprender texto \cite{devlin2019}, y posteriormente los LLM generativos que se usan hoy en los asistentes conversacionales. Para este proyecto son relevantes tres: DialoGPT, entrenado específicamente para diálogo \cite{zhang2020dialogpt}; BlenderBot, diseñado para mantener el contexto y la personalidad a lo largo de la charla \cite{roller2021}; y FLAN-T5, ajustado para seguir instrucciones \cite{chung2024flan}.
+
+\textbf{Alucinaciones y recuperación aumentada (RAG).} El riesgo principal de un LLM es que invente información que suena convincente pero es falsa, lo que se conoce como alucinación. La técnica de generación aumentada por recuperación busca primero la información en una base de datos propia de la empresa y solo después redacta la respuesta con ese material \cite{lewis2020}, lo que reduce el riesgo y mantiene al bot dentro del dominio del negocio.
+
+\textbf{Análisis de sentimiento.} Consiste en clasificar la carga emocional de un texto. Herramientas como VADER asignan una polaridad basándose en un léxico y reglas de intensidad \cite{hutto2014}, y sirven para detectar cuándo un cliente se está frustrando, tal como lo aplicó Flórez Salazar en su modelo de transferencia al asesor humano \cite{florez2022}.
+
+\textbf{Confianza y experiencia del cliente (CX).} Desde la Teoría de Confirmación de Expectativas, la satisfacción aparece cuando el desempeño percibido supera lo que el usuario esperaba \cite{bhattacherjee2001}. Aplicado a chatbots, esto significa que la adopción no depende solo de que el bot funcione, sino de que la interacción se sienta interactiva, humana y agradable \cite{ding2024}.
+
+\textbf{Marco normativo.} Cualquier sistema que almacene conversaciones con clientes en Colombia debe cumplir la Ley 1581 de 2012 sobre protección de datos personales \cite{ley1581}, lo que condiciona decisiones técnicas como dónde se alojan los datos y cuánto tiempo se conservan.
+
+\begin{center}
+    \includegraphics[width=0.8\textwidth]{img/ResumenResultado.png}
+\end{center}
+
+\subsubsection{Nivel Macro}
+
+En el nivel Macro, el proyecto se inscribe en la transformación digital del comercio electrónico que se disparó tras la pandemia, donde la atención al cliente ya no es solo un soporte sino una parte vital de la estrategia comercial.\\ El dominio específico es la industria del interiorismo y el diseño de interiores, un sector que funciona como una fábrica creativa y que depende totalmente de que las ideas de los clientes se entiendan a la perfección para volverse realidad. El problema general es la saturación en los canales de mensajes, lo que causa demoras en las respuestas, pérdida de clientes potenciales y una mala percepción de la marca en redes sociales.\\ Por eso, el área de estudio es la Inteligencia Artificial conversacional aplicada a mejorar la experiencia del cliente (CX), buscando que los asistentes virtuales dejen de ser simples contestadores automáticos y se conviertan en herramientas capaces de razonar y mantener el contexto como lo haría un humano \cite{ding2024}.
+
+\subsubsection{Nivel Meso}
+
+Para el nivel Meso, la solución propuesta es el desarrollo de un chatbot conversacional avanzado que utiliza el paradigma de los modelos de lenguaje de gran escala (LLM) alojados en plataformas como Hugging Face.\\ El proyecto no se queda en una sola tecnología, sino que adopta una metodología de evaluación comparativa entre agentes específicos: DialoGPT para lograr fluidez y naturalidad en charlas abiertas \cite{zhang2020dialogpt}, BlenderBot por su capacidad de recordar el contexto de la conversación \cite{roller2021}, y FLAN-T5 por su potencia para seguir instrucciones complejas y dar respuestas estructuradas \cite{chung2024flan}.\\ La arquitectura del sistema es modular e incluye una interfaz de usuario (UI), una API de comunicación, un motor de procesamiento de lenguaje natural (NLP) y un módulo de gestión de datos que garantiza la seguridad y evita ataques como las inyecciones SQL \cite{ley1581}.\\ Todo esto bajo un enfoque de apoyo a la toma de decisiones, donde el bot no solo responde preguntas, sino que guía al usuario en su compra.
+
+\subsubsection{Nivel Micro}
+
+En el nivel Micro, el sistema se evalúa mediante métricas muy puntuales que determinan si el chatbot realmente funciona para el negocio de Idear. Primero está la Calidad Conversacional, donde se mide la coherencia y la comprensión de la intención del usuario.\\ Segundo, la Precisión de la Información, evaluando el porcentaje de respuestas correctas basadas en los datos reales de la empresa y vigilando que el modelo no genere ``alucinaciones'' o información falsa, riesgo que se mitiga con técnicas de recuperación aumentada \cite{lewis2020}.\\ Un punto clave es la Capacidad de Recomendación, donde se mide el ``Score de Recomendación'' y si el bot es capaz de justificar por qué sugiere un servicio específico.\\ Finalmente, se miden aspectos técnicos como el tiempo de respuesta, que debe ser menor a 3 segundos, la velocidad de procesamiento y la viabilidad económica del modelo considerando el costo por cada interacción generada.
+
+\newpage

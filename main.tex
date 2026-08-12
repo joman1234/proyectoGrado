@@ -1,0 +1,179 @@
+\documentclass[12pt,letterpaper]{article}
+
+% ---------------------------------------------------------
+% 1. Configuración de fuente Arial (usando Helvetica)
+% ---------------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage[spanish]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault} % Fuente sans-serif predeterminada
+
+% ---------------------------------------------------------
+% 2. Configuración de títulos con titlesec
+% ---------------------------------------------------------
+\usepackage{titlesec}
+
+% PRIMER NIVEL: Arial 12, mayúscula, CENTRADO, texto inicia aparte a 2 interlíneas
+\titleformat{\section}
+  {\normalfont\fontsize{12}{14.4}\selectfont\centering} % <--- CAMBIO AQUÍ: \centering
+  {\thesection.}
+  {0.5em}
+  {}
+\titlespacing*{\section}{0pt}{2\baselineskip}{1\baselineskip}
+
+% SEGUNDO NIVEL: Arial 12, mayúscula, alineado a la izquierda, texto inicia aparte
+\titleformat{\subsection}
+  {\normalfont\fontsize{12}{14.4}\selectfont\raggedright}
+  {\thesubsection}
+  {0.5em}
+  {}
+\titlespacing*{\subsection}{0pt}{2\baselineskip}{1\baselineskip}
+
+% TERCER NIVEL: Arial 12, cursiva, izquierda, texto inicia en la misma línea tras punto
+\titleformat{\subsubsection}[runin]
+  {\normalfont\fontsize{12}{14.4}\selectfont\itshape}
+  {\thesubsubsection}
+  {0.5em}
+  {}
+  [.]
+\titlespacing*{\subsubsection}{0pt}{1\baselineskip}{0.5em}
+
+% CUARTO NIVEL: Arial 12, cursiva, izquierda, texto inicia en la misma línea tras punto
+\titleformat{\paragraph}[runin]
+  {\normalfont\fontsize{12}{14.4}\selectfont\itshape}
+  {\theparagraph}
+  {0.5em}
+  {}
+  [.]
+\titlespacing*{\paragraph}{0pt}{1\baselineskip}{0.5em}
+
+% Profundidad de numeración
+\setcounter{secnumdepth}{4}
+
+% ---------------------------------------------------------
+% 3. Configuración para el Quinto Nivel (Viñetas en cursiva)
+% ---------------------------------------------------------
+\usepackage{enumitem}
+\newlist{nivelcinco}{itemize}{1}
+\setlist[nivelcinco]{label=\textbullet, leftmargin=*, labelsep=0.5em}
+\newcommand{\tituloCinco}[1]{\item \textit{#1.} }
+
+\usepackage[T1]{fontenc}
+
+\usepackage[
+    top=3cm,
+    bottom=3cm,
+    left=3cm,
+    right=2cm
+]{geometry}
+
+\usepackage{setspace}
+\setstretch{1.15}
+
+\usepackage{ragged2e}
+\usepackage{float}
+\usepackage{tabularx}
+\usepackage{booktabs}
+
+\usepackage{csquotes}
+\usepackage[backend=biber,style=apa,natbib=true]{biblatex}
+\addbibresource{referencias.bib}
+
+\begin{document}
+\justifying
+
+%========================
+% PORTADA
+%========================
+\newgeometry{
+    top=4cm,
+    bottom=3cm,
+    left=3cm,
+    right=2cm
+}
+
+\pagestyle{empty}      % Oculta numeración
+\input{portada}
+\restoregeometry
+
+%========================
+% CONTRAPORTADA
+%========================
+\newgeometry{
+    top=4cm,
+    bottom=3cm,
+    left=3cm,
+    right=2cm
+}
+
+\input{contraPortada}
+\restoregeometry
+
+%========================
+% RESTAURAR NUMERACIÓN
+%========================
+\clearpage
+\pagestyle{plain}
+\setcounter{page}{3}
+
+% Índice (cuando lo agregues)
+%\tableofcontents
+%\newpage
+
+% Introducción
+\input{Introduccion}
+
+% Planteamiento del problema
+\newpage
+\input{PlanteamientoProblema}
+
+% Justificación
+\newpage
+\input{justificacion}
+
+% Objetivos
+\newpage
+\input{Objetivos}
+
+% Alcance
+\newpage
+\input{Alcance}
+
+% Marco Teórico
+\newpage
+\input{MarcoTeorico}
+
+% Marco Legal y Normativo
+\newpage
+\input{MarcoLegalYNormativo}
+
+% Estudio de mercado
+\newpage
+\input{EstudioMercado}
+
+% Metodología aplicada
+\newpage
+\input{MetodologiaAplicada}
+
+% Cronograma del proyecto
+\newpage
+\input{CronogramaProyecto}
+
+% Descripción de las fases del proyecto
+\newpage
+\input{DescripcionFasesProyecto}
+
+% Desarrollo del proyecto
+\newpage
+\input{DesarrolloProyecto}
+
+% Estimación de costos del proyecto
+\newpage
+\input{EstimacionCostosProyecto}
+
+
+\newpage
+\input{Referencias}
+
+\end{document}

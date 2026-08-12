@@ -1,0 +1,140 @@
+\section{Desarrollo del proyecto}
+
+\subsection{Selección del paradigma, proceso, métodos, técnicas y herramientas}
+
+\subsubsection{Paradigma de investigación}
+
+El proyecto se desarrolla bajo un paradigma empírico-analítico con enfoque cuantitativo. Se
+elige este paradigma porque el objetivo no es únicamente construir el chatbot, sino
+seleccionar entre varios agentes conversacionales mediante métricas medibles y comparables.
+Esa decisión no puede tomarse por preferencia o intuición, sino a partir de datos obtenidos
+en pruebas controladas, lo que exige un tratamiento estadístico de los resultados.
+
+Este mismo enfoque es el que emplearon Ding y Najaf para validar su modelo de adopción a
+partir de datos recolectados de consumidores reales \cite{ding2024}, y el que utilizó Flórez
+Salazar para comparar el desempeño de distintos algoritmos antes de quedarse con uno
+\cite{florez2022}.
+
+\subsubsection{Paradigma de programación}
+
+En el plano técnico se adopta el paradigma de programación orientada a objetos, apoyado en
+una arquitectura modular. Cada componente del sistema, es decir la interfaz de usuario, la
+API de comunicación, el motor de procesamiento de lenguaje natural y el módulo de gestión de
+datos, se implementa como una unidad independiente con responsabilidades definidas.
+
+Esta decisión no es solo estética, porque permite reemplazar el modelo de lenguaje sin tener
+que reescribir el resto del sistema. Dado que el proyecto contempla evaluar al menos tres
+agentes distintos antes de elegir uno, esa independencia entre módulos es indispensable.
+Además, es la misma lógica de cuatro módulos que Dogan y Gurcan señalaron como la razón por
+la cual su sistema resultó escalable a otras organizaciones \cite{dogan2024}.
+
+\subsubsection{Proceso y ciclo de vida}
+
+El proceso se estructura sobre la metodología CRISP-DM \cite{wirth2000}, ya justificada en
+la sección de metodología aplicada, articulada con un ciclo de vida iterativo e incremental.
+
+Se descarta un modelo en cascada porque el proyecto tiene un componente experimental que
+hace imposible definir todo desde el inicio: no se sabe cuál agente conversacional funcionará
+mejor hasta haberlos probado, y esa evaluación ocurre a mitad del desarrollo. El modelo
+iterativo permite construir una versión funcional, medirla, ajustarla y volver a medir, que es
+exactamente lo que CRISP-DM plantea con su ciclo de retorno entre evaluación y preparación de
+datos.
+
+\subsubsection{Métodos y técnicas}
+
+Las técnicas empleadas se distribuyen a lo largo de las cinco fases definidas en el
+cronograma:
+
+\begin{itemize}
+    \item \textbf{Entrevistas semiestructuradas} con el personal de Idear, para levantar
+    requerimientos y entender cómo se atienden hoy las consultas.
+    \item \textbf{Análisis documental} del histórico de conversaciones de los canales
+    digitales, con el fin de identificar las preguntas frecuentes reales y no las supuestas.
+    \item \textbf{Casos de uso} para formalizar los requerimientos funcionales.
+    \item \textbf{Normalización lingüística} mediante un diccionario de sinónimos, de manera
+    que el bot asocie términos coloquiales con la intención correcta, técnica tomada del
+    trabajo de Yandun y Revelo \cite{yandun2025}.
+    \item \textbf{Prototipado} de la interfaz conversacional para validar el flujo de diálogo
+    antes de conectar el modelo definitivo.
+    \item \textbf{Evaluación comparativa de agentes} mediante un banco de preguntas de prueba
+    aplicado por igual a los tres modelos candidatos, midiendo calidad conversacional,
+    precisión de la información, capacidad de recomendación y tiempo de respuesta.
+    \item \textbf{Pruebas unitarias, de integración y funcionales} durante la fase de
+    validación.
+    \item \textbf{Encuesta de satisfacción con escala Likert} aplicada a usuarios reales al
+    final del proceso, siguiendo el instrumento empleado en los antecedentes revisados
+    \cite{dogan2024,ding2024}.
+\end{itemize}
+
+\subsubsection{Herramientas de desarrollo}
+
+\begin{itemize}
+    \item \textbf{Python} como lenguaje principal del backend, por su ecosistema de
+    bibliotecas para inteligencia artificial y procesamiento de lenguaje natural.
+    \item \textbf{Flask} como framework web para exponer la API que comunica la interfaz con
+    el motor de inteligencia artificial.
+    \item \textbf{Hugging Face} como plataforma de acceso a los agentes conversacionales
+    candidatos: DialoGPT \cite{zhang2020dialogpt}, BlenderBot \cite{roller2021} y FLAN-T5
+    \cite{chung2024flan}.
+    \item \textbf{Ollama} para la ejecución local de modelos de lenguaje durante la fase de
+    pruebas, evitando costos por consumo de API.
+    \item \textbf{MySQL} como sistema de gestión de la base de datos, con consultas
+    parametrizadas para prevenir inyecciones SQL conforme a lo exigido por la Ley 1581 de
+    2012 \cite{ley1581}.
+    \item \textbf{HTML, CSS y JavaScript} para la interfaz conversacional del usuario final.
+    \item \textbf{Visual Studio Code} como entorno de desarrollo integrado.
+\end{itemize}
+
+Todas las herramientas seleccionadas son de código abierto o de uso gratuito, lo que
+mantiene el costo de licenciamiento en cero, según lo reflejado en la estimación de costos
+del proyecto.
+
+\subsection{Definición de herramientas para la gestión del proyecto}
+
+Dado que el proyecto es desarrollado por dos personas durante 16 semanas con una dedicación
+estimada de 120 horas, se requieren herramientas que permitan coordinar el trabajo, controlar
+el avance frente al cronograma y mantener versionado el código.
+
+\subsubsection{Gestión de tareas y seguimiento}
+
+Se emplea un tablero \textbf{Kanban} para administrar las actividades derivadas de las cinco
+fases del cronograma. Cada subfase se convierte en una tarjeta con responsable y fecha
+estimada, y se mueve entre las columnas de pendiente, en proceso y terminado. Esta
+herramienta se elige por ser gratuita, visual y suficiente para un equipo pequeño, donde una
+plataforma más robusta agregaría carga administrativa sin aportar control real.
+
+El seguimiento frente al cronograma se realiza mediante el \textbf{diagrama de Gantt} ya
+presentado en la sección de planificación, contrastando semanalmente lo ejecutado contra lo
+planeado para detectar retrasos a tiempo.
+
+\subsubsection{Control de versiones}
+
+Se utiliza \textbf{Git} como sistema de control de versiones y \textbf{GitHub} como
+repositorio remoto. Esto permite que ambos integrantes trabajen simultáneamente sin
+sobrescribir el trabajo del otro, mantener un historial de cambios y revertir a una versión
+anterior si una modificación rompe el funcionamiento del sistema. El repositorio se organiza
+con una rama principal estable y ramas de trabajo por funcionalidad, integrándose solo cuando
+el código ha sido probado.
+
+\subsubsection{Documentación y comunicación}
+
+La documentación técnica y los entregables académicos se gestionan en \textbf{Google Drive},
+que permite edición simultánea y conserva el historial de versiones de cada documento. El
+informe final se elabora en \textbf{Overleaf}, dado que trabaja sobre \LaTeX{} de forma
+colaborativa y en la nube.
+
+La comunicación diaria del equipo se maneja por mensajería instantánea, y las reuniones de
+seguimiento con la empresa y con el asesor se realizan de manera presencial o por
+videoconferencia según disponibilidad.
+
+\subsubsection{Resumen de herramientas de gestión}
+
+\begin{itemize}
+    \item \textbf{Tablero Kanban:} administración de tareas por fase y responsable.
+    \item \textbf{Diagrama de Gantt:} control de avance frente al cronograma de 16 semanas.
+    \item \textbf{Git y GitHub:} versionado del código y trabajo colaborativo.
+    \item \textbf{Google Drive:} almacenamiento y documentación compartida.
+    \item \textbf{Overleaf:} redacción colaborativa del informe final.
+    \item \textbf{Mensajería y videoconferencia:} comunicación del equipo y reuniones de
+    seguimiento.
+\end{itemize}
